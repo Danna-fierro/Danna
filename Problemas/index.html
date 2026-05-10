@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danna Camila Fierro Hermosillo</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #f0f2f5; 
+            margin: 0; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start; /* Ajustado para que el contenido fluya hacia abajo */
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        h1 { 
+            color: #333; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            margin-bottom: 50px; 
+            font-size: 2.2rem;
+        }
+
+        .contenedor-botones {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr); 
+            gap: 25px; 
+            max-width: 1200px; 
+            width: 100%;
+            margin-bottom: 50px; /* Espacio entre los botones y la imagen */
+        }
+
+        .boton {
+            background-color:#800020; 
+            color: white;
+            padding: 40px 20px; 
+            text-decoration: none;
+            border-radius: 15px; 
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.2s, background-color 0.2s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .boton:hover {
+            background-color:#800020;
+            transform: translateY(-5px);
+        }
+
+        /* Estilo para la imagen centrada */
+        .imagen-centrada {
+            max-width: 80%; /* Para que no sea gigante en pantallas grandes */
+            height: auto;
+            border-radius: 20px; /* Bordes redondeados para que combine con los botones */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border: 5px solid white; /* Un pequeño marco blanco para que resalte */
+        }
+
+        @media (max-width: 900px) {
+            .contenedor-botones { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>DANNA CAMILA FIERRO HERMOSILLO</h1>
+
+    <div class="contenedor-botones">
+        <a href="style/apartado1.html" class="boton">Apartado 1</a>
+        <a href="style/apartado2.html" class="boton">Apartado 2</a>
+        <a href="style/apartado3.html" class="boton">Apartado 3</a>
+        <a href="style/apartado4.html" class="boton">Apartado 4</a>
+        <a href="style/apartado5.html" class="boton">Apartado 5</a>
+        
+        <a href="style/apartado6.html" class="boton">Apartado 6</a>
+        <a href="style/apartado7.html" class="boton">Apartado 7</a>
+        <a href="style/apartado8.html" class="boton">Apartado 8</a>
+        <a href="style/apartado9.html" class="boton">Apartado 9</a>
+        <a href="style/apartado10.html" class="boton">Apartado 10</a>
+    </div>
+
+    <img src="imagenes/corazon.jpg" width="500">
+</body>
+</html>
